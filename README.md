@@ -1,2 +1,2 @@
 # Portafolio-profesional-Santiago-Guzman-Garcia
-Portafolio Profesional Santiago Guzman Garcia
+Nota: Se suponia que en la parte de la biografia hubiese una imagen de mi persona. En mi editor de codigo, al correr todo el aplicativo funcionaba perfectamente, pero a la hora de subirlo a GitHub la imagen dejo de ser mostrada en la pagina desplegada. Trate de resolverlo, pero realmente no entiendo por que pasa esta situacion. Todo lo demas funciona perfectamente.
